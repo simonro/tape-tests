@@ -1,0 +1,12 @@
+name: Wrong number or mistake
+description: A figure, rule or file that looks wrong.
+labels: [bug]
+body:
+  - type: input
+    attributes: {label: Test folder, placeholder: 9-20-ema-pullback}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: What looks wrong, description: "File, line or figure, and what you expected."}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: How you checked it}

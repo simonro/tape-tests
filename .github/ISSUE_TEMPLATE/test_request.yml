@@ -1,0 +1,12 @@
+name: Test request
+description: Suggest a trading idea to test.
+labels: [test request]
+body:
+  - type: input
+    attributes: {label: Source, description: "Link to the video, article or paper."}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: The rules it states, description: "Entry, stop, exit, filters. Quote the numbers the source gives."}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: What it leaves open, description: "Anything the source does not give as a number."}

@@ -1,0 +1,20 @@
+# Declared 2026-12-18 before any run. Simon's decisions D1 to D8 (rules.md); nothing here is tuned. No (proxy) values:
+# the trend filter has no threshold, and the lengths 9 / 20 / 30 minutes come from the sources.
+defaults:
+  signal_minutes: [1, 5]      # 1m feeds VWAP and the opening range; decisions on 5m closes only
+  ema_fast: 9
+  ema_slow: 20
+  warmup_bars: 60            # 5m bars before the first decision
+  or_minutes: 30             # rule 3: 09:30 to 10:00
+  entry_start: "10:05"       # rule 12: first 5m close after the range completes
+  entry_end: "14:00"         # rule 12
+  flat_time: "15:55"
+  stop_ticks: 1              # rule 9: ticks beyond the pullback extreme
+  allow_long: true
+  allow_short: true          # D6
+  max_trades_per_day: 2      # D8
+  max_open_positions: 21     # whole basket, no cross-symbol skips
+  risk_usd: 250.0
+  max_position_usd: 100000.0
+  max_participation: 0.01
+grid: {}
